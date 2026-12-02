@@ -1,0 +1,1 @@
+O backend será desenvolvido em PHP utilizando o framework Laravel, com banco de dados relacional MySQL. A arquitetura será organizada para separar as regras de negócio da camada de apresentação, permitindo utilizar uma interface web responsiva ou um aplicativo mobile conectado por API. A definição final da interface será realizada após validação dos requisitos acadêmicos.
